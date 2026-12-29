@@ -37,3 +37,4 @@ fi
 ../magiskboot cpio "$ramdisk" 'add 0755 system/bin/recovery system/bin/recovery'
 ../magiskboot repack ../r.img new-boot.img
 cp new-boot.img ../r-patched.img
+cp new-boot.img ../recovery-patched.img
